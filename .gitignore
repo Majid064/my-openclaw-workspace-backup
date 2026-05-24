@@ -1,0 +1,8 @@
+# Secrets and environment files to ignore
+*secret*
+*key*
+*token*
+*.env
+*.pem
+*.crt
+.DS_Store
